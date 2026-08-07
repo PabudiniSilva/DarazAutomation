@@ -1,0 +1,16 @@
+{
+  "valid": {
+    "email": "codewaveautomation@gmail.com",
+    "password": "CodeWaveTeste@001"
+  },
+  "invalid": {
+    "email": "invalid@example.com",
+    "password": "WrongPassword123!"
+  },
+  "searchKeywords": {
+    "valid": "laptop",
+    "valid2": "watch",
+    "suggestion": "phone",
+    "invalid": "zzzznonexistentproduct9999"
+  }
+}
